@@ -1,3 +1,16 @@
 body{
     background-color: #f9f5eb;
 }
+
+header {
+    background-color: #dcebd4;
+}
+
+footer {
+    background-color: #172e20;
+    color: #f9f5eb
+}
+
+.dropdown-menu {
+    background-color: #dcebd4;
+}

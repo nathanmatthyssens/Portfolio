@@ -4,96 +4,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Neem contact op met Nathan Matthyssens voor vragen over projecten, netwerkbeheer of mogelijke samenwerkingen.">
+    <meta name="description"
+        content="Neem contact op met Nathan Matthyssens voor vragen over projecten, netwerkbeheer of mogelijke samenwerkingen.">
     <title>Contact - Nathan Matthyssens</title>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="js/kaart.js" defer></script>
+    <script src="js/menu.js" defer></script>
 </head>
 
 <body class="font-sans">
-    <div class="max-w-6xl mx-auto px-4">
-        <header class="flex flex-col md:items-center md:justify-between gap-4 md:flex-row">
-            <div class="flex items-center gap-3">
-                <img src="images/logo.png" alt="Logo portfolio" width="64" height="64" class="size-16 object-contain">
-                <h1 class="text-xl font-bold">Nathan Matthyssens</h1>
+    <header class="py-4">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:items-center md:justify-between gap-4 md:flex-row">
+                <img src="assets/images/logo.png" alt="Logo portfolio" width="64" height="64" class="size-16 object-contain">
+
+                <input type="checkbox" id="menu-knop" class="peer sr-only">
+
+                <label for="menu-knop" class="border border-green-900 text-green-900 px-3 py-2 md:hidden">
+                    Menu
+                </label>
+                <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                    <ul class="flex flex-col md:flex-row md:gap-2">
+                        <li>
+                            <a href="index.html"
+                                class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Home</a>
+                        </li>
+                        <li class="group relative">
+                            <a href="portfolio.html"
+                                class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Projecten</a>
+
+                            <ul
+                                class="dropdown-menu absolute left-0 top-full z-10 hidden group-hover:block group-focus-within:block rounded-lg">
+                                <li>
+                                    <a href="project-webwiz.html"
+                                        class="block rounded-lg px-3 py-2 text-green-900  hover:bg-amber-100">WebWiz -
+                                        Netwerkinfrastructuur</a>
+                                </li>
+                                <li>
+                                    <a href="project-topdesign.html"
+                                        class="block rounded-lg px-3 py-2 text-green-900 hover:bg-amber-100">TopDesign -
+                                        Routing
+                                        &amp; Switching</a>
+                                </li>
+                                <li>
+                                    <a href="project-3.html"
+                                        class="block rounded-lg px-3 py-2 text-green-900 hover:bg-amber-100">Project
+                                        3</a>
+                                </li>
+                                <li>
+                                    <a href="project-4.html"
+                                        class="block rounded-lg px-3 py-2 text-green-900 hover:bg-amber-100">Project
+                                        4</a>
+                                </li>
+                                <li>
+                                    <a href="project-5.html"
+                                        class="block rounded-lg px-3 py-2 text-green-900 hover:bg-amber-100">Project
+                                        5</a>
+                                </li>
+                                <li>
+                                    <a href="project-6.html"
+                                        class="block rounded-lg px-3 py-2 text-green-900 hover:bg-amber-100">Project
+                                        6</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="contact.html" aria-current="page"
+                                class="block px-3 py-2 rounded-lg bg-green-900 text-amber-100 font-semibold">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
+        </div>
+    </header>
 
-            <input type="checkbox" id="menu-knop" class="peer sr-only">
-
-            <label for="menu-knop" class="rounded-lg border border-green-900 text-green-900 px-3 py-2 md:hidden">
-                Menu
-            </label>
-            <nav class="hidden w-full peer-checked:block md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row md:gap-2">
-                    <li>
-                        <a href="index.html"
-                            class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Home</a>
-                    </li>
-                    <li>
-                        <a href="portfolio.html"
-                            class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Projecten</a>
-                    </li>
-                    <li>
-                        <a href="contact.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg text-amber-100 bg-green-900 font-semibold">Contact</a>
-                    </li>
-                </ul>
-            </nav>
-        </header>
-
+    <div class="max-w-6xl px-4 mx-auto">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <main class="md:col-span-2">
-                <h2 class="text-2xl font-bold text-green-900">Contact</h2>
+                <h1 class="text-2xl font-bold text-green-900 mt-4 mb-2">Contact</h1>
 
-                <p class="mt-4">
+                <p class="mt-8 mb-4">
                     Heb je een vraag of wil je meer informatie?
                     Neem gerust contact op.
                 </p>
 
                 <form name="contact" method="post" data-netlify="true">
-                    <p>
-                        <label for="naam" class="block">Naam</label>
-                        <input type="text" id="naam" name="naam" required autocomplete="name" class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2">
+                    <p class="mb-4 mt-8">
+                        <label for="naam" class="block mb-2">Naam</label>
+                        <input type="text" id="naam" name="naam" required autocomplete="name"
+                            class="mt-1 w-full border border-gray-400 bg-white px-3 py-2">
+                    </p>
+
+                    <p class="mb-4">
+                        <label for="email" class="block mb-2">E-mailadres</label>
+                        <input type="email" id="email" name="email"
+                            class="mt-1 w-full border border-gray-400 bg-white px-3 py-2 peer" required
+                            autocomplete="email" aria-describedby="email-hulp">
+
+                        <span id="email-hulp" class="block mt-2 text-sm text-gray-600">Geef een geldig e-mailadres
+                            op.</span>
+
+                        <span class="hidden text-sm text-red-700 peer-user-invalid:block">Vul een geldig e-mailadres
+                            in.</span>
                     </p>
 
                     <p>
-                        <label for="email" class="block">E-mailaddres</label>
-                        <input type="email" id="email" name="email" class="mt-1 w-full border border-gray-400 bg-white px-3 py-2 peer" required autocomplete="email" aria-describedby="email-hulp">
+                        <label for="bericht" class="block mb-2">Bericht</label>
+                        <textarea name="bericht" id="bericht"
+                            class="mt-1 w-full border border-gray-400 bg-white px-3 py-2 peer" required></textarea>
 
-                        <span id="email-hulp" class="text-sm text-gray-600">Geef een geldig e-mailadres op.</span>
-
-                        <span class="hidden text-sm text-red-700 peer-user-invalid:block">Vul een geldig e-mailadres in.</span>
-                    </p>
-
-                    <p>
-                        <label for="bericht" class="block">Bericht</label>
-                        <textarea name="bericht" id="bericht" class="mt-1 w-full border border-gray-400 rounded-lg bg-white px-3 py-2 peer" required></textarea>
-                    
                         <span class="hidden text-sm text-red-700 peer-user-invalid:block">Vul je bericht in.</span>
                     </p>
 
-                    <p class="mt-4 text-gray-600">
+                    <p class="text-gray-600">
                         Bedankt voor uw bericht. Ik neem zo snel mogelijk contact op.
                     </p>
-                    <button type="submit" class="rounded-lg bg-green-900 px-4 py-2 text-white hover:bg-green-800">Verzenden</button>
+                    <button type="submit"
+                        class="bg-green-900 px-4 py-2 mt-16 mb-8 text-white hover:bg-green-800">Verzenden</button>
                 </form>
 
             </main>
 
-            <aside>
-                <h2 class="font-bold text-xl text-green-900">Contact info</h2>
+            <div class="flex justify-end">
+                <aside class="mt-16">
+                    <h2 class="font-bold text-xl text-green-900">Contact info</h2>
 
-                <p class="mt-4">E-mailadres: jouw e-mailadres</p>
-                <p class="mt-4">Andere contactinformatie</p>
-            </aside>
+                    <p class="mt-4">E-mailadres: jouw e-mailadres</p>
+                    <p class="mt-4">Andere contactinformatie</p>
+
+                    <h2 class="font-bold text-xl text-green-900 mt-8">Locatie</h2>
+
+                    <div id="kaart" class="relative z-0 mt-4 h-80 w-full"></div>
+                </aside>
+            </div>
         </div>
+    </div>
 
-        <footer class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <footer class="mt-8 py-4">
+        <div class="max-w-6xl mx-auto px-4 gap-4 flex flex-col md:items-center md:flex-row md:justify-between">
             <p>Nathan Matthyssens</p>
 
+            <a href="contact.html">Contact</a>
+
             <p>&copy; 2026</p>
-        </footer>
-    </div>
+        </div>
+    </footer>
 </body>
 
 </html>

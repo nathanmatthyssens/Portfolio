@@ -4,100 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bekijk de projecten van Nathan Matthyssens, student systeem- en netwerkbeheer aan AP Hogeschool.">
+    <meta name="description"
+        content="Bekijk de projecten van Nathan Matthyssens, student systeem- en netwerkbeheer aan AP Hogeschool.">
     <title>Portfolio - Nathan Matthyssens</title>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/portfolio.js" defer></script>
+    <script src="js/menu.js" defer></script>
 </head>
 
 <body class="font-sans">
-    <div class="max-w-6xl mx-auto px-4">
-        <header class="flex flex-col md:items-center md:justify-between gap-4 md:flex-row">
-            <div class="flex items-center gap-3">
-                <img src="images/logo.png" alt="Logo portfolio" width="64" height="64" class="size-16 object-contain">
-                <h1 class="text-xl font-bold">Nathan Matthyssens</h1>
+    <header class="py-4">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:items-center md:justify-between gap-4 md:flex-row">
+                <img src="assets/images/logo.png" alt="Logo portfolio" width="64" height="64" class="size-16 object-contain">
+
+                <input type="checkbox" id="menu-knop" class="peer sr-only">
+
+                <label for="menu-knop" class="rounded-lg border border-green-900 text-green-900 px-3 py-2 md:hidden">
+                    Menu
+                </label>
+                <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                    <ul class="flex flex-col md:flex-row md:gap-2">
+                        <li>
+                            <a href="index.html"
+                                class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Home</a>
+                        </li>
+                        <li class="group relative">
+                            <a href="portfolio.html" aria-current="page"
+                                class="block px-3 py-2 rounded-lg bg-green-900 text-amber-100 font-semibold">Projecten</a>
+
+                            <ul
+                                class="dropdown-menu absolute left-0 top-full z-10 hidden group-hover:block group-focus-within:block rounded-lg">
+                                <li>
+                                    <a href="project-webwiz.html"
+                                        class="block px-3 py-2 text-green-900 hover:bg-amber-100">WebWiz -
+                                        Netwerkinfrastructuur</a>
+                                </li>
+                                <li>
+                                    <a href="project-topdesign.html"
+                                        class="block px-3 py-2 text-green-900 hover:bg-amber-100">TopDesign - Routing &amp; Switching</a>
+                                </li>
+                                <li>
+                                    <a href="project-3.html" class="block px-3 py-2 text-green-900 hover:bg-amber-100">Project 3</a>
+                                </li>
+                                <li>
+                                    <a href="project-4.html" class="block px-3 py-2 text-green-900 hover:bg-amber-100">Project 4</a>
+                                </li>
+                                <li>
+                                    <a href="project-5.html" class="block px-3 py-2 text-green-900 hover:bg-amber-100">Project 5</a>
+                                </li>
+                                <li>
+                                    <a href="project-6.html" class="block px-3 py-2 text-green-900 hover:bg-amber-100">Project 6</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
+        </div>
+    </header>
 
-            <input type="checkbox" id="menu-knop" class="peer sr-only">
-
-            <label for="menu-knop" class="rounded-lg border border-green-900 text-green-900 px-3 py-2 md:hidden">
-                Menu
-            </label>
-            <nav class="hidden w-full peer-checked:block md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row md:gap-2">
-                    <li>
-                        <a href="index.html"
-                            class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Home</a>
-                    </li>
-                    <li>
-                        <a href="portfolio.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg bg-green-900 text-amber-100 font-semibold">Projecten</a>
-                    </li>
-                    <li>
-                        <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-green-900 hover:bg-amber-100">Contact</a>
-                    </li>
-                </ul>
-            </nav>
-        </header>
-
+    <div class="max-w-6xl px-4 mx-auto">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <main class="md:col-span-2">
-                <a href="index.html" class="text-green-900 underline">Terug naar home</a>
-                <h2 class="text-2xl font-bold text-green-900">Mijn projecten</h2>
+                <h1 class="text-2xl font-bold text-green-900 mt-4">Mijn projecten</h1>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <section>
-                        <h3 class="text-xl font-bold text-amber-800 mt-4">WebWiz - Netwerkinfrastructuur</h3>
-                        <img src="images/webwiz.png" alt="Netwerkinfrastructuur opdracht fysieke laag van het OSI model" width="1920" height="768" class="w-full rounded-lg aspect-video object-cover">
-                        <p>Ontwerpen van een fysieke netwerkinfrastructuur</p>
-                        <a href="project.html" class="text-green-900 underline hover:bg-amber-100">Bekijk project</a>
-                    </section>
+                <p id="melding" role="status">Projecten laden...</p>
 
-                    <section>
-                        <h3 class="text-xl font-bold text-amber-800 mt-4">TopDesign - Routing &amp; Switching</h3>
-                        <img src="images/topdesign.png" alt="Netwerkontwerp met switches, netwerkkabels, VLAN-topologie" width="1920" height="768" class="w-full rounded-lg aspect-video object-cover">
-                        <p>Configuratie en testen van een computernetwerk.</p>
-                        <a href="project.html" class="text-green-900 underline hover:bg-amber-100">Bekijk project</a>
-                    </section>
-
-                    <section>
-                        <h3 class="text-xl font-bold text-amber-800 mt-4">Project 3</h3>
-                        <p>Korte beschrijving van het project.</p>
-                    </section>
-
-                    <section>
-                        <h3 class="text-xl font-bold text-amber-800 mt-4">Project 4</h3>
-                        <p>Korte beschrijving van het project.</p>
-                    </section>
-
-                    <section>
-                        <h3 class="text-xl font-bold text-amber-800 mt-4">Project 5</h3>
-                        <p>Korte beschrijving van het project.</p>
-                    </section>
-
-                    <section>
-                        <h3 class="text-xl font-bold text-amber-800 mt-4">Project 6</h3>
-                        <p>Korte beschrijving van het project.</p>
-                    </section>
-                </div>
+                <div id="lijst" class="mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8"></div>
             </main>
 
-            <aside>
-                <h2 class="font-bold text-xl text-green-900">Meer weten?</h2>
-                <p class="mt-4">Wil je meer informatie of contact opnemen?</p>
-                <a href="contact.html" class="text-green-900 underline hover:bg-amber-100">Contact</a>
-            </aside>
+            <div class="flex justify-end mx-24">
+                <aside class="w-full mt-16">
+                    <h2 class="font-bold text-xl text-green-900">Meer weten?</h2>
+                    <p class="mt-4">Wil je meer informatie of contact opnemen?</p>
+                    <a href="contact.html" class="text-green-900 underline hover:bg-amber-100">Contact</a>
+                </aside>
+            </div>
         </div>
+    </div>
 
-        <footer class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <footer class="mt-8 py-4">
+        <div class="max-w-6xl mx-auto px-4 gap-4 flex flex-col md:items-center md:flex-row md:justify-between">
             <p>Nathan Matthyssens</p>
 
             <a href="contact.html">Contact</a>
 
             <p>&copy; 2026</p>
-        </footer>
-    </div>
+        </div>
+    </footer>
+    <template id="sjabloon">
+        <article>
+            <h2 data-veld="titel" class="text-xl font-bold text-amber-800 mt-4 mb-4"></h2>
+            <img data-veld="afbeelding" src="assets/images/placeholder.png" alt=""
+                class="h-40 w-full rounded-t-lg object-cover">
+            <div class="pt-4">
+                <p data-veld="samenvatting"></p>
+                <a data-veld="link" href="#" class="text-green-900 underline hover:bg-amber-100"></a>
+            </div>
+        </article>
+    </template>
 </body>
 
 </html>

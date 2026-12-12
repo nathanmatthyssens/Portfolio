@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "WebWiz - Netwerkinfrastructuur",
+        "samenvatting": "Ontwerpen van een fysieke netwerkinfrastructuur voor een fictief bedrijf.",
+        "afbeelding": "assets/images/webwiz.png",
+        "alt": "Netwerkinfrastructuur van het project WebWiz",
+        "link": "project-webwiz.html"
+    },
+    {
+        "titel": "TopDesign - Routing & Switching",
+        "samenvatting": "Configuratie en testen van een computernetwerk met VLAN's en inter-VLAN-routing.",
+        "afbeelding": "assets/images/topdesign.png",
+        "alt": "Netwerkontwerp van het project TopDesign",
+        "link": "project-topdesign.html"
+    },
+    {
+        "titel": "Project 3",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/logo.png",
+        "alt": "Logo van het portfolio",
+        "link": "project-3.html"
+    },
+    {
+        "titel": "Project 4",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/logo.png",
+        "alt": "Logo van het portfolio",
+        "link": "project-4.html"
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/logo.png",
+        "alt": "Logo van het portfolio",
+        "link": "project-5.html"
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/logo.png",
+        "alt": "Logo van het portfolio",
+        "link": "project-6.html"
+    }
+]
