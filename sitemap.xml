@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/portfolio.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/contact.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/project-webwiz.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/project-topdesign.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/project-creaTech.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/project-4.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/project-5.html</loc> 
+    </url>
+
+    <url> 
+        <loc>https://nathan-matthyssens.netlify.app/project-6.html</loc> 
+    </url>
+</urlset>

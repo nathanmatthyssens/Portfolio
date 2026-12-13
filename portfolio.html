@@ -7,6 +7,7 @@
     <meta name="description"
         content="Bekijk de projecten van Nathan Matthyssens, student systeem- en netwerkbeheer aan AP Hogeschool.">
     <title>Portfolio - Nathan Matthyssens</title>
+    <link rel="canonical" href="https://nathan-matthyssens.netlify.app/portfolio.html">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
@@ -86,6 +87,30 @@
                 <p id="melding" role="status">Projecten laden...</p>
 
                 <div id="lijst" class="mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8"></div>
+
+                <template id="sjabloon">
+                    <article>
+                        <h2 data-veld="titel" class="text-xl font-bold text-amber-800 mt-2 mb-2"></h2>
+                        <img data-veld="afbeelding" src="assets/images/placeholder.png" alt=""
+                            class="h-40 w-full object-cover">
+                        <div class="pt-4">
+                            <p data-veld="samenvatting"></p>
+                            <a data-veld="link" href="#" class="text-green-900 underline hover:bg-amber-100"></a>
+                        </div>
+                    </article>
+                </template>
+
+                <noscript>
+                    <h2>Mijn projecten</h2>
+                    <ul>
+                        <li><a href="project-webwiz.html">WebWiz</a></li>
+                        <li><a href="project-topdesign.html">TopDesign</a></li>
+                        <li><a href="project-creaTech.html">CreaTech</a></li>
+                        <li><a href="project-4.html">Project 4</a></li>
+                        <li><a href="project-5.html">Project 5</a></li>
+                        <li><a href="project-6.html">Project 6</a></li>
+                    </ul>
+                </noscript>
             </main>
 
             <div class="flex justify-end mx-16">
@@ -105,16 +130,6 @@
             <a href="contact.html">Contact</a>
         </div>
     </footer>
-    <template id="sjabloon">
-        <article>
-            <h2 data-veld="titel" class="text-xl font-bold text-amber-800 mt-2 mb-2"></h2>
-            <img data-veld="afbeelding" src="assets/images/placeholder.png" alt="" class="h-40 w-full object-cover">
-            <div class="pt-4">
-                <p data-veld="samenvatting"></p>
-                <a data-veld="link" href="#" class="text-green-900 underline hover:bg-amber-100"></a>
-            </div>
-        </article>
-    </template>
 </body>
 
 </html>

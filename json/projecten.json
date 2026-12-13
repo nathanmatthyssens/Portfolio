@@ -16,28 +16,28 @@
     {
         "titel": "CreaTech - Enterprise Networking",
         "samenvatting": "Configureren en beveiligen van bedrijfsnetwerken met technieken voor routing, switching en redundantie.",
-        "afbeelding": "assets/images/CreaTech1.png",
+        "afbeelding": "assets/images/CreaTech.jpg",
         "alt": "CreaTech",
         "link": "project-creaTech.html"
     },
     {
         "titel": "Project 4",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/Logo - Copy.png",
+        "afbeelding": "assets/images/Logo - Copy.jpg",
         "alt": "Logo van het portfolio",
         "link": "project-4.html"
     },
     {
         "titel": "Project 5",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/Logo - Copy.png",
+        "afbeelding": "assets/images/Logo - Copy.jpg",
         "alt": "Logo van het portfolio",
         "link": "project-5.html"
     },
     {
         "titel": "Project 6",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/Logo - Copy.png",
+        "afbeelding": "assets/images/Logo - Copy.jpg",
         "alt": "Logo van het portfolio",
         "link": "project-6.html"
     }
